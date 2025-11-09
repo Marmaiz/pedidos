@@ -1,0 +1,35 @@
+<mvc:View controllerName="project1.controller.Pedidos"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page title="{i18n>title}">
+
+    <content>
+        <VBox class="sapUiContentPadding sapUiSmallMargin">
+
+                <OverflowToolbar>
+                    <SearchField liveChange=".onSearch" width="100%"></SearchField>
+                </OverflowToolbar>
+
+                <List 
+                id="listPedidos"
+                headerText="Pedidos" 
+                items="{path: 'mProduct>/Pedidos'}" 
+                mode="SingleSelectMaster" 
+                itemPress="onPressProduct"
+                growing="true"
+                growingThreshold="10"
+                growingScrollToLoad="false"
+                >
+
+                    <StandardListItem 
+                    title="{mProduct>id_pedido}"
+                    type="Active"></StandardListItem
+                    >
+                
+                </List>
+
+            </VBox>
+        
+    </content>
+    </Page>
+</mvc:View>

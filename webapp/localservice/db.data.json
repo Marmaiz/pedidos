@@ -1,0 +1,27 @@
+{
+    "ProductCollection":[
+                    {
+                        "ProductId": "001",
+                        "Name": "Mango",                                            
+                        "Description": "Mango de la Axarquia",
+                        "ProductPicUrl": "https://comefruta.es/wp-content/uploads/2013/12/mango-malaga-510x510.jpg"                     
+                    },
+                    {
+                        "ProductId": "002",
+                        "Name": "Aguacate",                        
+                        "Description": "Aguacate de la Axarquia",
+                        "ProductPicUrl": "https://www.almiradevelez.es/wp-content/uploads/2025/07/aguacate-hass-velez-malaga-axarquia.png"
+                    }
+                ],
+
+    "Pedidos":[
+                    {
+                        "id_pedido": "001",
+                        "id_socio": "",                                            
+                        "fecha_pedido": "",
+                        "fecha_salida": "",
+                        "estado": "",
+                        "precio_total":""
+                    }
+                ]
+}
